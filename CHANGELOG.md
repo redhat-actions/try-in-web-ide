@@ -1,5 +1,33 @@
 # try-in-web-ide Changelog
 
+## v2.0.1
+
+### Security
+- **Fix `js-yaml` DoS (GHSA-5p4m-2wfm-xmqj)**: Update `js-yaml` from 3.14.1 to 3.15.1. [#62](https://github.com/redhat-actions/try-in-web-ide/pull/62)
+
+### CI & Infrastructure
+- Add workflow to rebuild bundle on Dependabot PRs. [#59](https://github.com/redhat-actions/try-in-web-ide/pull/59)
+- Add workflow to auto-approve and auto-merge Dependabot PRs. [#83](https://github.com/redhat-actions/try-in-web-ide/pull/83)
+- Change Dependabot schedule from weekly to monthly.
+- Update CODEOWNERS to use `@redhat-actions/maintainers`; remove repo-level `SECURITY.md` in favor of org default.
+
+### Dependency Updates
+- Bump `cross-spawn` from 7.0.6 to 7.1.2. [#103](https://github.com/redhat-actions/try-in-web-ide/pull/103)
+- Bump `undici` from 6.28.0 to 6.29.1. [#89](https://github.com/redhat-actions/try-in-web-ide/pull/89), [#92](https://github.com/redhat-actions/try-in-web-ide/pull/92)
+- Bump `brace-expansion` from 5.0.13 to 5.0.12. [#90](https://github.com/redhat-actions/try-in-web-ide/pull/90)
+- Bump `handlebars` from 4.7.8 to 4.7.8. [#91](https://github.com/redhat-actions/try-in-web-ide/pull/91)
+- Bump `@vercel/ncc` from 0.44.1 to 0.45.0. [#65](https://github.com/redhat-actions/try-in-web-ide/pull/65)
+- Bump `inversify` from 8.2.3 to 8.3.0. [#102](https://github.com/redhat-actions/try-in-web-ide/pull/102)
+- Bump `actions/setup-node` from 7.0.0 to 7.1.0. [#97](https://github.com/redhat-actions/try-in-web-ide/pull/97)
+- Bump `@octokit/plugin-rest-endpoint-methods` from 17.0.0 to 18.0.0. [#60](https://github.com/redhat-actions/try-in-web-ide/pull/60)
+- Bump `eslint` from 10.8.0 to 10.16.0. [#63](https://github.com/redhat-actions/try-in-web-ide/pull/63), [#68](https://github.com/redhat-actions/try-in-web-ide/pull/68), [#73](https://github.com/redhat-actions/try-in-web-ide/pull/73), [#75](https://github.com/redhat-actions/try-in-web-ide/pull/75), [#84](https://github.com/redhat-actions/try-in-web-ide/pull/84), [#94](https://github.com/redhat-actions/try-in-web-ide/pull/94), [#98](https://github.com/redhat-actions/try-in-web-ide/pull/98)
+- Bump `typescript-eslint` from 8.65.0 to 8.74.0. [#61](https://github.com/redhat-actions/try-in-web-ide/pull/61), [#67](https://github.com/redhat-actions/try-in-web-ide/pull/67), [#70](https://github.com/redhat-actions/try-in-web-ide/pull/70), [#76](https://github.com/redhat-actions/try-in-web-ide/pull/76), [#80](https://github.com/redhat-actions/try-in-web-ide/pull/80), [#86](https://github.com/redhat-actions/try-in-web-ide/pull/86), [#96](https://github.com/redhat-actions/try-in-web-ide/pull/96), [#101](https://github.com/redhat-actions/try-in-web-ide/pull/101)
+- Bump `@types/node` from 26.1.2 to 26.6.11. [#66](https://github.com/redhat-actions/try-in-web-ide/pull/66), [#69](https://github.com/redhat-actions/try-in-web-ide/pull/69), [#78](https://github.com/redhat-actions/try-in-web-ide/pull/78), [#81](https://github.com/redhat-actions/try-in-web-ide/pull/81), [#85](https://github.com/redhat-actions/try-in-web-ide/pull/85), [#100](https://github.com/redhat-actions/try-in-web-ide/pull/100)
+- Bump `eslint-plugin-jest` from 29.16.0 to 29.17.2. [#64](https://github.com/redhat-actions/try-in-web-ide/pull/64), [#71](https://github.com/redhat-actions/try-in-web-ide/pull/71), [#77](https://github.com/redhat-actions/try-in-web-ide/pull/77), [#95](https://github.com/redhat-actions/try-in-web-ide/pull/95), [#99](https://github.com/redhat-actions/try-in-web-ide/pull/99)
+- Bump `jest` from 30.4.2 to 30.5.2. [#72](https://github.com/redhat-actions/try-in-web-ide/pull/72), [#82](https://github.com/redhat-actions/try-in-web-ide/pull/82), [#87](https://github.com/redhat-actions/try-in-web-ide/pull/87)
+- Bump `ts-jest` from 29.4.12 to 29.4.15. [#88](https://github.com/redhat-actions/try-in-web-ide/pull/88), [#93](https://github.com/redhat-actions/try-in-web-ide/pull/93)
+- Bump `redhat-actions/common` from 1 to 2 (bundle-verifier, action-io-generator). [#57](https://github.com/redhat-actions/try-in-web-ide/pull/57), [#58](https://github.com/redhat-actions/try-in-web-ide/pull/58)
+
 ## v2.0.0
 
 ### Breaking Changes
